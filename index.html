@@ -1,0 +1,760 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2639
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 ArialMT;}
+{\colortbl;\red255\green255\blue255;\red26\green26\blue26;\red255\green255\blue255;\red16\green60\blue192;
+}
+{\*\expandedcolortbl;;\cssrgb\c13333\c13333\c13333;\cssrgb\c100000\c100000\c100000;\cssrgb\c6667\c33333\c80000;
+}
+\paperw11900\paperh16840\margl1440\margr1440\vieww28600\viewh18000\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs26 \cf2 \cb3 \expnd0\expndtw0\kerning0
+<!DOCTYPE html>\cb1 \
+\cb3 <html lang="en">\cb1 \
+\cb3 <head>\cb1 \
+\cb3 \'a0 \'a0 <meta charset="UTF-8">\cb1 \
+\cb3 \'a0 \'a0 <meta name="viewport" content="width=device-width, initial-scale=1.0">\cb1 \
+\cb3 \'a0 \'a0 <title>TaxBot NG - AI Tax Compliance Assistant for Nigerian SMEs</title>\cb1 \
+\cb3 \'a0 \'a0 <script src="{\field{\*\fldinst{HYPERLINK "https://cdn.tailwindcss.com/"}}{\fldrslt \cf4 \ul \ulc4 https://cdn.tailwindcss.com}}"></script>\cb1 \
+\cb3 \'a0 \'a0 <link href="{\field{\*\fldinst{HYPERLINK "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"}}{\fldrslt \cf4 \ul \ulc4 https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap}}" rel="stylesheet">\cb1 \
+\cb3 \'a0 \'a0 <script src="{\field{\*\fldinst{HYPERLINK "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"}}{\fldrslt \cf4 \ul \ulc4 https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js}}"></script>\cb1 \
+\cb3 \'a0 \'a0 <script src="{\field{\*\fldinst{HYPERLINK "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"}}{\fldrslt \cf4 \ul \ulc4 https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js}}"></script>\cb1 \
+\cb3 \'a0 \'a0 <script src="{\field{\*\fldinst{HYPERLINK "https://unpkg.com/lucide@latest"}}{\fldrslt \cf4 \ul \ulc4 https://unpkg.com/lucide@latest}}"></script>\cb1 \
+\cb3 \'a0 \'a0 <style>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 :root \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 --primary: #008751;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 --secondary: #1a1a1a;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 --accent: #00d084;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 body \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 font-family: 'Inter', sans-serif;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background: #0a0a0a;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 color: #ffffff;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 overflow-x: hidden;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 h1, h2, h3, h4, h5, h6 \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 font-family: 'Space Grotesk', sans-serif;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .gradient-text \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background: linear-gradient(135deg, #008751 0%, #00d084 50%, #ffffff 100%);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 -webkit-background-clip: text;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 -webkit-text-fill-color: transparent;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background-clip: text;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .glass-card \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background: rgba(255, 255, 255, 0.03);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 backdrop-filter: blur(20px);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 border: 1px solid rgba(255, 255, 255, 0.1);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .nigeria-green \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 color: #008751;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .bg-nigeria-green \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background-color: #008751;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .floating \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 animation: float 6s ease-in-out infinite;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 @keyframes float \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 0%, 100% \{ transform: translateY(0px); \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 50% \{ transform: translateY(-20px); \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .pulse-ring \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 position: relative;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .pulse-ring::before \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 content: '';\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 position: absolute;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 left: 50%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 top: 50%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 transform: translate(-50%, -50%);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 width: 100%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 height: 100%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 border-radius: 50%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 border: 2px solid #008751;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 @keyframes pulse \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 0%, 100% \{ opacity: 1; transform: translate(-50%, -50%) scale(1); \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 50% \{ opacity: 0; transform: translate(-50%, -50%) scale(1.5); \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .chat-bubble \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 position: relative;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background: #25d366;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 border-radius: 20px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 padding: 16px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 color: white;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 max-width: 280px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 animation: slideIn 0.5s ease-out;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .chat-bubble::after \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 content: '';\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 position: absolute;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 bottom: 0;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 left: -10px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 width: 20px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 height: 20px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background: #25d366;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 border-bottom-right-radius: 16px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 @keyframes slideIn \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 from \{ opacity: 0; transform: translateX(-20px); \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 to \{ opacity: 1; transform: translateX(0); \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .grid-pattern \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background-size: 40px 40px;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .noise \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 position: fixed;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 top: 0;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 left: 0;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 width: 100%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 height: 100%;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 pointer-events: none;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 z-index: 50;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 opacity: 0.03;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='{\field{\*\fldinst{HYPERLINK "http://www.w3.org/2000/svg'%3E%3Cfilter"}}{\fldrslt \cf4 \ul \ulc4 http://www.w3.org/2000/svg'%3E%3Cfilter}} id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .scroll-reveal \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 opacity: 0;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 transform: translateY(30px);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .feature-card:hover \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 transform: translateY(-10px);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 border-color: #008751;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 box-shadow: 0 20px 40px -15px rgba(0, 135, 81, 0.3);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 .stat-number \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 background: linear-gradient(180deg, #ffffff 0%, #008751 100%);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 -webkit-background-clip: text;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 -webkit-text-fill-color: transparent;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 </style>\cb1 \
+\cb3 </head>\cb1 \
+\cb3 <body class="antialiased">\cb1 \
+\cb3 \'a0 \'a0 <div class="noise"></div>\cb1 \
+\cb3 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 <!-- Navigation -->\cb1 \
+\cb3 \'a0 \'a0 <nav class="fixed w-full z-50 top-0 transition-all duration-300" id="navbar">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex justify-between items-center h-20">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-10 h-10 bg-nigeria-green rounded-lg flex items-center justify-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="bot" class="w-6 h-6 text-white"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-2xl font-bold tracking-tight">TaxBot<span class="nigeria-green">NG</span></span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="hidden md:flex items-center space-x-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#features" class="text-gray-300 hover:text-white transition-colors">Features</a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#how-it-works" class="text-gray-300 hover:text-white transition-colors">How it Works</a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#pricing" class="text-gray-300 hover:text-white transition-colors">Pricing</a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#testimonials" class="text-gray-300 hover:text-white transition-colors">Testimonials</a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="hidden md:block text-gray-300 hover:text-white transition-colors">Login</button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="bg-nigeria-green hover:bg-green-700 text-white px-6 py-3 rounded-full font-medium transition-all transform hover:scale-105 flex items-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Start Free Trial</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="arrow-right" class="w-4 h-4"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </nav>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- Hero Section -->\cb1 \
+\cb3 \'a0 \'a0 <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden grid-pattern">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <!-- Background Elements -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="absolute inset-0 overflow-hidden">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute top-20 left-10 w-72 h-72 bg-green-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute top-40 right-10 w-72 h-72 bg-white rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob animation-delay-2000"></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute -bottom-8 left-1/2 w-72 h-72 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid lg:grid-cols-2 gap-12 items-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="space-y-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="inline-flex items-center space-x-2 glass-card px-4 py-2 rounded-full">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="flex h-2 w-2 rounded-full bg-green-400 pulse-ring"></span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-sm text-gray-300">Trusted by 500+ Nigerian SMEs</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h1 class="text-5xl md:text-7xl font-bold leading-tight">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 Tax Compliance<br>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="gradient-text">Simplified.</span><br>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 On WhatsApp.\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </h1>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-xl text-gray-400 max-w-lg leading-relaxed">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 Your AI-powered tax assistant that handles FIRS compliance, VAT calculations, and tax filing reminders\'97all within WhatsApp. Built specifically for Nigerian businesses.\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex flex-col sm:flex-row gap-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="bg-nigeria-green hover:bg-green-700 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all transform hover:scale-105 flex items-center justify-center space-x-2 shadow-lg shadow-green-900/50">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="message-circle" class="w-5 h-5"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Chat on WhatsApp</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="glass-card hover:bg-white/10 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all flex items-center justify-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="play-circle" class="w-5 h-5"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Watch Demo</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-6 text-sm text-gray-400">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>FIRS Approved</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="shield-check" class="w-4 h-4 text-green-500"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Bank-grade Security</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="zap" class="w-4 h-4 text-green-500"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>24/7 Available</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Phone Mockup -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="relative flex justify-center lg:justify-end">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="relative w-80 h-[600px] bg-gray-900 rounded-[3rem] border-8 border-gray-800 shadow-2xl floating overflow-hidden">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Phone Screen -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute inset-0 bg-[#075e54] flex flex-col">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- WhatsApp Header -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="bg-[#128c7e] p-4 flex items-center space-x-3 pt-12">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="bot" class="w-6 h-6 text-green-800"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="font-semibold text-white">TaxBot NG</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-xs text-green-100">Online</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Chat Area -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex-1 bg-[#e5ddd5] p-4 space-y-4 overflow-hidden relative">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="bg-white p-3 rounded-lg rounded-tl-none shadow-sm max-w-[80%] text-sm text-gray-800">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 Hello! I'm your AI tax assistant. I can help you calculate VAT, check CAC compliance status, and remind you of tax deadlines. What would you like to do today?\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="chat-bubble ml-auto text-sm">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 I need to file my company income tax return\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="bg-white p-3 rounded-lg rounded-tl-none shadow-sm max-w-[80%] text-sm text-gray-800">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 I can help with that! Your due date is June 30th. Based on your turnover, you'll need form CIT 1. Shall I guide you through the documents needed?\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute bottom-4 left-4 right-4 bg-white rounded-full p-2 flex items-center space-x-2 shadow-lg">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-gray-400 text-sm pl-3">Type a message...</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="ml-auto w-8 h-8 bg-[#128c7e] rounded-full flex items-center justify-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="mic" class="w-4 h-4 text-white"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Notification Badge -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute -top-4 -right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full animate-bounce">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 New Message\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Floating Elements -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute top-20 -left-10 glass-card p-4 rounded-xl floating" style="animation-delay: 1s;">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-3">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-10 h-10 bg-green-500/20 rounded-full flex items-center justify-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="calculator" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-xs text-gray-400">VAT Calculated</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="font-bold text-green-400">\uc0\u8358 125,000</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute bottom-32 -right-10 glass-card p-4 rounded-xl floating" style="animation-delay: 2s;">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-3">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-10 h-10 bg-blue-500/20 rounded-full flex items-center justify-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="file-check" class="w-5 h-5 text-blue-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-xs text-gray-400">Compliance Status</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="font-bold text-blue-400">100% Good</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- Stats Section -->\cb1 \
+\cb3 \'a0 \'a0 <section class="py-20 border-y border-white/10 bg-black/50">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl md:text-5xl font-bold stat-number mb-2">\uc0\u8358 2.5B+</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-gray-400">Taxes Optimized</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl md:text-5xl font-bold stat-number mb-2">500+</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-gray-400">SMEs Helped</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl md:text-5xl font-bold stat-number mb-2">98%</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-gray-400">Compliance Rate</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl md:text-5xl font-bold stat-number mb-2">24/7</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-gray-400">AI Support</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- Features Section -->\cb1 \
+\cb3 \'a0 \'a0 <section id="features" class="py-32 relative">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-center mb-20 scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h2 class="text-4xl md:text-5xl font-bold mb-6">Everything You Need for<br><span class="gradient-text">Tax Compliance</span></h2>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-xl text-gray-400 max-w-2xl mx-auto">From VAT calculations to CAC annual returns, our AI handles the complexity so you can focus on growing your business.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Feature 1 -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl transition-all duration-300 feature-card scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-14 h-14 bg-green-500/10 rounded-xl flex items-center justify-center mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="calculator" class="w-7 h-7 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Smart VAT Calculator</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 leading-relaxed">Automatically calculate 7.5% VAT on invoices, track input vs output VAT, and generate monthly VAT reports ready for FIRS submission.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Feature 2 -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl transition-all duration-300 feature-card scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="bell-ring" class="w-7 h-7 text-blue-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Deadline Reminders</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 leading-relaxed">Never miss a filing date. Get WhatsApp alerts for CIT, VAT, WHT, and PAYE deadlines with automatic document checklists.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Feature 3 -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl transition-all duration-300 feature-card scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="file-text" class="w-7 h-7 text-purple-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Document Generator</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 leading-relaxed">Generate tax invoices, receipts, and compliance reports that meet FIRS standards. Export to PDF or Excel instantly.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Feature 4 -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl transition-all duration-300 feature-card scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-14 h-14 bg-yellow-500/10 rounded-xl flex items-center justify-center mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="building-2" class="w-7 h-7 text-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">CAC Integration</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 leading-relaxed">Check your company's compliance status with the Corporate Affairs Commission. Get alerts for annual returns and post-incorporation filings.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Feature 5 -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl transition-all duration-300 feature-card scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-14 h-14 bg-red-500/10 rounded-xl flex items-center justify-center mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="users" class="w-7 h-7 text-red-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Employee Tax (PAYE)</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 leading-relaxed">Calculate Pay As You Earn tax for your staff, generate payslips, and prepare monthly remittance schedules for state IRS.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Feature 6 -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl transition-all duration-300 feature-card scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-14 h-14 bg-cyan-500/10 rounded-xl flex items-center justify-center mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="shield" class="w-7 h-7 text-cyan-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Audit Trail</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 leading-relaxed">Maintain complete records of all tax transactions and filings. Be audit-ready with organized digital documentation.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- How It Works -->\cb1 \
+\cb3 \'a0 \'a0 <section id="how-it-works" class="py-32 bg-gradient-to-b from-black to-green-950/20">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-center mb-20 scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h2 class="text-4xl md:text-5xl font-bold mb-6">Start in <span class="gradient-text">30 Seconds</span></h2>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-xl text-gray-400">No downloads. No complex setup. Just WhatsApp.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid md:grid-cols-3 gap-12 relative">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Connecting Line -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gradient-to-r from-green-500/0 via-green-500/50 to-green-500/0 -translate-y-1/2"></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="relative text-center scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-20 h-20 bg-nigeria-green rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 shadow-lg shadow-green-500/30">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-2xl font-bold">1</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Save Our Number</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400">Add TaxBot NG to your contacts: <span class="text-green-400 font-mono">+234 80X XXX XXXX</span></p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="relative text-center scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-20 h-20 bg-nigeria-green rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 shadow-lg shadow-green-500/30">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-2xl font-bold">2</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Say "Hello"</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400">Send any message on WhatsApp to activate your AI tax assistant instantly.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="relative text-center scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-20 h-20 bg-nigeria-green rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 shadow-lg shadow-green-500/30">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-2xl font-bold">3</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h3 class="text-xl font-bold mb-3">Stay Compliant</h3>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400">Start calculating taxes, setting reminders, and generating reports immediately.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- Testimonials -->\cb1 \
+\cb3 \'a0 \'a0 <section id="testimonials" class="py-32">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-center mb-20 scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h2 class="text-4xl md:text-5xl font-bold mb-6">Loved by Nigerian<br><span class="gradient-text">Business Owners</span></h2>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid md:grid-cols-3 gap-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-1 mb-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-300 mb-6 leading-relaxed">"TaxBot NG saved me from missing my VAT deadline last month. The WhatsApp reminders are a lifesaver for busy entrepreneurs like me."</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center text-white font-bold">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 AC\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="font-semibold">Adaobi Chukwu</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-sm text-gray-400">CEO, AfriStyle Fashion</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-1 mb-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-300 mb-6 leading-relaxed">"I used to pay accountants \uc0\u8358 150k monthly. Now TaxBot handles 80% of my tax work for a fraction of the cost. Best investment for my logistics business."</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 OJ\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="font-semibold">Oluwaseun Johnson</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-sm text-gray-400">Founder, SwiftLogistics</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-1 mb-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-300 mb-6 leading-relaxed">"The CAC compliance checker helped me discover my annual returns were overdue. Saved me from penalties. Highly recommended!"</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 FM\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="font-semibold">Fatima Mohammed</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-sm text-gray-400">Director, TechHub Abuja</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- Pricing -->\cb1 \
+\cb3 \'a0 \'a0 <section id="pricing" class="py-32 bg-gradient-to-b from-green-950/20 to-black">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-center mb-20 scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h2 class="text-4xl md:text-5xl font-bold mb-6">Simple, Transparent <span class="gradient-text">Pricing</span></h2>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-xl text-gray-400">Choose the plan that fits your business size</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Starter -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-sm text-gray-400 mb-2">Starter</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl font-bold mb-6">Free</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 mb-8">Perfect for trying out</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <ul class="space-y-4 mb-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>VAT Calculator</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>5 Tax Queries/month</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Basic Reminders</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </ul>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="w-full py-3 border border-white/20 rounded-full hover:bg-white/10 transition-colors">Get Started</button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Pro -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl border-green-500/50 relative transform scale-105 shadow-2xl shadow-green-900/20 scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-nigeria-green px-4 py-1 rounded-full text-sm font-semibold">Most Popular</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-sm text-gray-400 mb-2">Pro</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl font-bold mb-6">\uc0\u8358 5,000<span class="text-lg text-gray-400">/month</span></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 mb-8">For growing SMEs</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <ul class="space-y-4 mb-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Unlimited Tax Queries</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Document Generation</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>CAC Compliance Check</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>PAYE Calculator</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Priority Support</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </ul>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="w-full py-3 bg-nigeria-green rounded-full hover:bg-green-700 transition-colors font-semibold">Start Free Trial</button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <!-- Enterprise -->\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="glass-card p-8 rounded-2xl scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-sm text-gray-400 mb-2">Enterprise</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="text-4xl font-bold mb-6">Custom</div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 mb-8">For large corporations</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <ul class="space-y-4 mb-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Everything in Pro</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Multi-company Support</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>API Access</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li class="flex items-center space-x-3 text-gray-300">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="check" class="w-5 h-5 text-green-400"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Dedicated Account Manager</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </ul>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="w-full py-3 border border-white/20 rounded-full hover:bg-white/10 transition-colors">Contact Sales</button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- CTA Section -->\cb1 \
+\cb3 \'a0 \'a0 <section class="py-32 relative overflow-hidden">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="absolute inset-0 bg-nigeria-green opacity-10"></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="absolute inset-0 grid-pattern opacity-20"></div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h2 class="text-4xl md:text-6xl font-bold mb-8 scroll-reveal">Ready to Simplify Your<br>Tax Compliance?</h2>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-xl text-gray-300 mb-12 scroll-reveal">Join 500+ Nigerian SMEs already using TaxBot NG to stay compliant and avoid penalties.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex flex-col sm:flex-row gap-4 justify-center scroll-reveal">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <button class="bg-white text-black px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-200 transition-all transform hover:scale-105 flex items-center justify-center space-x-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="message-circle" class="w-5 h-5"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span>Start Chatting on WhatsApp</span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </button>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="mt-6 text-sm text-gray-400 scroll-reveal">No credit card required. Free plan available forever.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </section>\cb1 \
+\
+\cb3 \'a0 \'a0 <!-- Footer -->\cb1 \
+\cb3 \'a0 \'a0 <footer class="border-t border-white/10 bg-black pt-20 pb-10">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="grid md:grid-cols-4 gap-12 mb-16">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="col-span-2">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex items-center space-x-2 mb-6">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="w-8 h-8 bg-nigeria-green rounded-lg flex items-center justify-center">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="bot" class="w-5 h-5 text-white"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <span class="text-xl font-bold">TaxBot<span class="nigeria-green">NG</span></span>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 mb-6 max-w-sm">AI-powered tax compliance for Nigerian SMEs. Making tax management as easy as sending a WhatsApp message.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex space-x-4">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#" class="w-10 h-10 glass-card rounded-full flex items-center justify-center hover:bg-white/10 transition-colors">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="twitter" class="w-5 h-5"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#" class="w-10 h-10 glass-card rounded-full flex items-center justify-center hover:bg-white/10 transition-colors">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="linkedin" class="w-5 h-5"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#" class="w-10 h-10 glass-card rounded-full flex items-center justify-center hover:bg-white/10 transition-colors">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <i data-lucide="instagram" class="w-5 h-5"></i>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h4 class="font-semibold mb-4">Product</h4>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <ul class="space-y-3 text-gray-400">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">Features</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">Pricing</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">Security</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">API</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </ul>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <h4 class="font-semibold mb-4">Company</h4>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <ul class="space-y-3 text-gray-400">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">About</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </ul>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <p class="text-gray-400 text-sm">\'a9 2024 TaxBot NG. All rights reserved.</p>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <div class="flex space-x-6 text-sm text-gray-400">\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 <a href="#" class="hover:text-white transition-colors">Terms of Service</a>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 </div>\cb1 \
+\cb3 \'a0 \'a0 </footer>\cb1 \
+\
+\cb3 \'a0 \'a0 <script>\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 // Initialize Lucide Icons\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 lucide.createIcons();\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 // GSAP Animations\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 gsap.registerPlugin(ScrollTrigger);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 // Navbar scroll effect\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 window.addEventListener('scroll', () => \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 const navbar = document.getElementById('navbar');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 if (window.scrollY > 50) \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 navbar.classList.add('bg-black/80', 'backdrop-blur-md', 'border-b', 'border-white/10');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \} else \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 navbar.classList.remove('bg-black/80', 'backdrop-blur-md', 'border-b', 'border-white/10');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 // Scroll reveal animations\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 gsap.utils.toArray('.scroll-reveal').forEach((element, i) => \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 {\field{\*\fldinst{HYPERLINK "http://gsap.to/"}}{\fldrslt \cf4 \ul \ulc4 gsap.to}}(element, \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 scrollTrigger: \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 trigger: element,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 start: "top 85%",\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 toggleActions: "play none none reverse"\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \},\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 opacity: 1,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 y: 0,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 duration: 0.8,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 ease: "power3.out",\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 delay: i * 0.1\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 // Stats counter animation\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 gsap.utils.toArray('.stat-number').forEach(stat => \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 const target = stat.innerText;\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 const isCurrency = target.includes('\uc0\u8358 ');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 const isPercentage = target.includes('%');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 const hasPlus = target.includes('+');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 let numValue = parseFloat(target.replace(/[^0-9.]/g, ''));\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 let suffix = target.replace(/[0-9.]/g, '').replace('\uc0\u8358 ', '');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 gsap.from(stat, \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 scrollTrigger: \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 trigger: stat,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 start: "top 85%"\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \},\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 textContent: 0,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 duration: 2,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 ease: "power1.out",\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 snap: \{ textContent: 1 \},\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 stagger: 1,\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 onUpdate: function() \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 let val = Math.ceil(this.targets()[0].textContent);\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 if (isCurrency) \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 stat.innerText = '\uc0\u8358 ' + (val / 1000000000).toFixed(1) + 'B' + (hasPlus ? '+' : '');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \} else if (isPercentage) \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 stat.innerText = val + '%';\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \} else \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 stat.innerText = val + (hasPlus ? '+' : '');\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0\'a0\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 // Smooth scroll for anchor links\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 document.querySelectorAll('a[href^="#"]').forEach(anchor => \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 anchor.addEventListener('click', function (e) \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 e.preventDefault();\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 const target = document.querySelector(this.getAttribute('href'));\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 if (target) \{\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 target.scrollIntoView(\{ behavior: 'smooth', block: 'start' \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \}\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 \'a0 \'a0 \});\cb1 \
+\cb3 \'a0 \'a0 </script>\cb1 \
+\cb3 </body>\cb1 \
+\cb3 </html>}
